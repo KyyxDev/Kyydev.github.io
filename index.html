@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pterodactyl Auto Installer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #161b22;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #30363d;
+    }
+    h1 { font-size: 32px; margin: 0; }
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #161b22;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      border: 1px solid #30363d;
+    }
+    pre {
+      background: #0d1117;
+      padding: 15px;
+      border-radius: 10px;
+      overflow-x: auto;
+      border: 1px solid #30363d;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 10px;
+      background: #238636;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #8b949e;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pterodactyl Zero‑Input Auto Installer</h1>
+    <p>Instalasi Panel & Wings otomatis + Cloudflare DNS API + Auto‑SSL</p>
+  </header>
+
+  <div class="container">
+    <h2>Instruksi Zero‑Input</h2>
+    <p>Jalankan perintah berikut di server Ubuntu 22.04:</p>
+
+    <pre><code>wget https://your-domain.com/install_ptero_auto.sh
+chmod +x install_ptero_auto.sh
+
+export ZERO=1
+export PANEL_DOMAIN=panel.example.com
+export WINGS_DOMAIN=wings.panel.example.com
+export ADMIN_EMAIL=you@example.com
+export PTERO_DB_PASS="PteroPass123!"
+export CF_API_TOKEN="CLOUDFLARE_TOKEN"
+
+sudo bash install_ptero_auto.sh</code></pre>
+
+    <a class="btn" href="#">Download Installer</a>
+  </div>
+
+  <footer>
+    Dibuat otomatis oleh ChatGPT — Siap dipakai & dapat dimodifikasi.
+  </footer>
+</body>
+</html>
